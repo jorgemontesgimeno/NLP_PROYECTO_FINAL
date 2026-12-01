@@ -1,0 +1,22 @@
+PAGOS Y FACTURACIÓN
+
+Métodos de pago
+Tienda Demo admite los siguientes métodos de pago ficticios para este ejercicio:
+- Tarjeta bancaria.
+- PayPal.
+- Transferencia bancaria.
+
+Confirmación del pago
+Un pedido pasa a estado confirmado cuando el sistema recibe la confirmación del pago. En las transferencias bancarias, la confirmación puede tardar hasta 2 días laborables.
+
+Pago rechazado
+Si el pago con tarjeta es rechazado, el cliente debe comprobar con su entidad bancaria que la operación está permitida. También puede intentar realizar de nuevo el pedido utilizando otro método de pago.
+
+Cargo duplicado
+Si el cliente observa dos cargos para un mismo pedido, debe contactar con soporte@tiendademo.example e indicar el número de pedido, la fecha y el importe de los cargos. No debe enviar el número completo de la tarjeta ni el código de seguridad.
+
+Facturas
+Para solicitar una factura, el cliente debe escribir a soporte@tiendademo.example e indicar el número de pedido y los datos de facturación necesarios. La tienda enviará la factura en formato digital.
+
+Seguridad
+El equipo de atención al cliente nunca solicitará contraseñas, códigos de verificación de un solo uso ni el código CVV de una tarjeta.

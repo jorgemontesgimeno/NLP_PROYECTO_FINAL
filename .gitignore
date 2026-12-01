@@ -1,0 +1,90 @@
+
+# ==========================================
+# CREDENCIALES Y VARIABLES DE ENTORNO
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# ENTORNOS VIRTUALES
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# JUPYTER
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# MODELOS ENTRENADOS
+# ==========================================
+models/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.onnx
+*.safetensors
+*.ckpt
+*.model
+
+# ==========================================
+# DATASETS Y DATOS PROCESADOS
+# ==========================================
+data/raw/
+data/processed/
+results/
+
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+# ==========================================
+# CACHE Y DESCARGAS DE MODELOS
+# ==========================================
+.cache/
+huggingface_cache/
+transformers_cache/
+
+# ==========================================
+# LOGS Y ARCHIVOS TEMPORALES
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# SISTEMA OPERATIVO
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# EDITORES
+# ==========================================
+.idea/
+.vscode/
+

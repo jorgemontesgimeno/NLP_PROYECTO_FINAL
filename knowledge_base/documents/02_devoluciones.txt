@@ -1,0 +1,24 @@
+POLÍTICA DE DEVOLUCIONES
+
+Plazo
+Los clientes pueden solicitar la devolución de un producto en un plazo de 30 días naturales desde la recepción del pedido.
+
+Condiciones
+- El producto debe estar sin usar y en su estado original.
+- Debe conservar, siempre que sea posible, su embalaje y etiquetas.
+- No se aceptan devoluciones de productos personalizados, salvo que tengan un defecto o exista un error en el envío.
+
+Cómo solicitar una devolución
+1. El cliente debe escribir a soporte@tiendademo.example.
+2. Debe indicar el número de pedido y el producto que desea devolver.
+3. Atención al cliente enviará instrucciones para tramitar la devolución.
+4. Una vez recibido e inspeccionado el producto, se comunicará la resolución.
+
+Reembolsos
+Si la devolución es aceptada, el reembolso se realizará utilizando el mismo método de pago empleado en la compra. El plazo estimado es de 5 a 10 días laborables desde la aprobación de la devolución, aunque puede variar según la entidad bancaria.
+
+Productos defectuosos o incorrectos
+Si el cliente recibe un producto defectuoso o diferente al solicitado, debe contactar con soporte@tiendademo.example e incluir el número de pedido y una descripción del problema. En estos casos, la tienda indicará cómo proceder sin coste de devolución para el cliente.
+
+Coste de devolución
+En las devoluciones por decisión del cliente, los gastos de envío de vuelta corren a cargo del cliente.

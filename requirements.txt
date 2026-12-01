@@ -20,3 +20,6 @@ pandas
 sentence-transformers
 scikit-learn
 joblib
+openai
+google-genai
+python-dotenv

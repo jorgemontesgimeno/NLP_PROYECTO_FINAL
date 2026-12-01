@@ -1,0 +1,28 @@
+PREGUNTAS FRECUENTES
+
+¿Cuánto tarda en llegar mi pedido?
+El envío estándar tarda entre 2 y 4 días laborables. El envío urgente tarda entre 1 y 2 días laborables. Son plazos estimados desde la confirmación del pedido.
+
+¿Cuánto cuesta el envío?
+El envío estándar cuesta 3,99 € y el urgente 6,99 €. Los pedidos superiores a 50 € tienen envío estándar gratuito.
+
+¿Cómo puedo saber dónde está mi pedido?
+Cuando el pedido sale del almacén, se envía un correo con un enlace de seguimiento. Revisa también la carpeta de spam.
+
+¿Cuánto tiempo tengo para devolver un producto?
+Puedes solicitar una devolución durante los 30 días naturales posteriores a la recepción, siempre que se cumplan las condiciones de la política de devoluciones.
+
+¿Cuándo recibiré el reembolso?
+Una vez aprobada la devolución, el reembolso suele tardar entre 5 y 10 días laborables, dependiendo de la entidad bancaria.
+
+¿Qué hago si recibo un producto defectuoso?
+Escribe a soporte@tiendademo.example con tu número de pedido y una descripción del problema. La tienda te indicará los siguientes pasos.
+
+¿Puedo cambiar la dirección de entrega?
+Si el pedido todavía no ha salido del almacén, contacta cuanto antes con soporte@tiendademo.example. Una vez enviado, no se garantiza que sea posible modificar la dirección.
+
+¿Cómo contacto con atención al cliente?
+Puedes escribir a soporte@tiendademo.example. Incluye el número de pedido cuando tu consulta esté relacionada con una compra.
+
+¿Estos documentos describen una tienda real?
+No. Tienda Demo y sus políticas son ficticias y se han creado exclusivamente para realizar pruebas académicas de búsqueda semántica y sistemas RAG.

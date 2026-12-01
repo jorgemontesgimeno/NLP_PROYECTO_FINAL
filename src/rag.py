@@ -7,6 +7,18 @@ from pathlib import Path
 import re
 import numpy as np
 
+from dotenv import load_dotenv
+from pathlib import Path
+import os
+
+ROOT = Path.cwd()
+
+load_dotenv(ROOT / ".env")
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+print("API Key cargada:", bool(GEMINI_API_KEY))
+
 # TF-IDF: transforma los textos en vectores numéricos
 from sklearn.feature_extraction.text import TfidfVectorizer
 
@@ -152,19 +164,14 @@ class DocumentRetriever:
         ]
 
 
+
 # ============================================================
-# 5. GENERACIÓN DE RESPUESTAS CON UN LLM
+# 5. GENERACIÓN DE RESPUESTAS CON GEMINI
 # ============================================================
 
-def generate_answer(question, chunks, model="gpt-4o-mini"):
-    """
-    Genera una respuesta utilizando un modelo de lenguaje (LLM).
-    Utiliza los chunks recuperados como contexto para responder
-    exclusivamente con información de la documentación.
-    """
+def generate_answer(question, chunks, model="gemini-2.5-flash"):
 
-    # Si no se han recuperado fragmentos, no se genera una respuesta.
-    # Se recomienda derivar la consulta a un agente humano.
+    # Si no hay fragmentos recuperados, deriva la consulta
     if not chunks:
         return {
             "answer": "No hay información suficiente en la documentación. Derivar a un agente.",
@@ -172,54 +179,77 @@ def generate_answer(question, chunks, model="gpt-4o-mini"):
             "escalate": True
         }
 
-    # Construye el contexto uniendo los chunks recuperados
-    # e incluyendo el nombre del documento de procedencia
+    # Construye el contexto con los fragmentos recuperados
     context = "\n\n".join(
         f"[{c['source']}] {c['text']}"
         for c in chunks
     )
 
     try:
-        # Importa el cliente de OpenAI
-        from openai import OpenAI
+        from google import genai
 
-        # Envía la pregunta y el contexto al modelo de lenguaje
-        response = OpenAI().chat.completions.create(
-            model=model,
-            temperature=0,
-            messages=[
-                {
-                    "role": "system",
-                    "content": (
-                        "Responde en español usando exclusivamente el contexto. "
-                        "No inventes. Si falta información, dilo y recomienda derivar. "
-                        "Cita los nombres de las fuentes."
-                    )
-                },
-                {
-                    "role": "user",
-                    "content": f"Pregunta: {question}\n\nContexto:\n{context}"
-                }
-            ]
+        # Inicializa el cliente de Gemini
+        client = genai.Client(
+            api_key=os.getenv("GEMINI_API_KEY")
         )
 
-        # Extrae el texto de la respuesta generada por el modelo
-        answer = response.choices[0].message.content or ""
+        # Construye el prompt
+        prompt = f"""
+        Eres un asistente de atención al cliente.
 
-        # Devuelve la respuesta, los documentos utilizados
-        # y un indicador de si es necesario derivar la consulta
+        Responde en español utilizando exclusivamente
+        la información del contexto.
+
+        No inventes información.
+
+        Si el contexto no permite responder a la pregunta,
+        responde exactamente: NO_ENCONTRADO.
+
+        Cita los nombres de los documentos utilizados.
+
+        CONTEXTO:
+        {context}
+
+        PREGUNTA:
+        {question}
+
+        RESPUESTA:
+        """
+
+        # Genera la respuesta mediante Gemini
+        response = client.models.generate_content(
+            model=model,
+            contents=prompt,
+            config={
+                "temperature": 0
+            }
+        )
+
+        answer = (response.text or "").strip()
+
+        # Comprueba si el modelo ha detectado falta de información
+        escalate = (
+            not answer or "NO_ENCONTRADO" in answer.upper()
+        )
+
+        if escalate:
+            answer = (
+                "No hay información suficiente en la documentación. "
+                "Derivar a un agente humano."
+            )
+
         return {
             "answer": answer,
             "sources": sorted(set(c["source"] for c in chunks)),
-            "escalate": False
+            "escalate": escalate
         }
 
     except Exception as e:
 
-        # Si ocurre algún error durante la generación,
-        # devuelve el contexto para revisión humana y activa la derivación
+        print("ERROR REAL:", repr(e))
+
         return {
-            "answer": f"Contexto recuperado para revisión humana. No se generó respuesta automática ({type(e).__name__}).",
+            "answer": f"Error al generar respuesta: {type(e).__name__}: {e}",
             "sources": sorted(set(c["source"] for c in chunks)),
             "escalate": True
         }
