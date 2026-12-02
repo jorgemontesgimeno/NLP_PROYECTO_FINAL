@@ -88,3 +88,10 @@ desktop.ini
 .idea/
 .vscode/
 
+
+# ==========================================
+# APLICACIÓN WEB
+# ==========================================
+app/generated/
+evaluation/results/exports/
+*.json.tmp

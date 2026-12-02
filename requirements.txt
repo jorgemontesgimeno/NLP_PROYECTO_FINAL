@@ -23,3 +23,10 @@ joblib
 openai
 google-genai
 python-dotenv
+# Aplicación web y evaluación (ya incluidas en nlp_env)
+tornado
+markdown-it-py
+pydantic
+# Solo si se añaden documentos PDF o DOCX a knowledge_base/documents
+# pypdf
+# python-docx
