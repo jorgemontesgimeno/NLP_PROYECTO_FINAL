@@ -1,0 +1,51 @@
+Customer Account and Privacy
+Document ID VEL-POL-06
+Version 3.0
+Effective date 1 March 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+1. Opening an account
+An account can be created on the website or in the app with an email address and a
+password.
+Customers must be at least 18 years old to create an account.
+Only one account can be created per email address.
+The account is activated after clicking the confirmation link sent by email. The link is
+valid for 24 hours.
+2. Changing account details
+Name, phone number, delivery addresses and communication preferences can be
+changed in My Account > Profile.
+To change the email address, a confirmation link is sent to the new address. The
+change is applied only after the link is confirmed.
+Changes to account details do not affect orders that have already been placed.
+3. Password recovery
+1. Click Forgot password on the login page and enter the email address of the account.
+2. An email with a reset link is sent. The link is valid for 60 minutes.
+3. If the email does not arrive, check the spam folder or request a new link.
+For security reasons, Customer Service cannot see, send or set a customer's password.
+Velora staff will never ask for a customer's password.
+After 5 failed login attempts, the account is locked for 30 minutes.
+4. Closing an account
+An account can be closed in My Account > Settings > Close account, or by asking
+Customer Service.
+An account cannot be closed while there are orders, returns or refunds in progress.
+Once closed, the account cannot be reactivated. Order history will no longer be
+available to the customer.
+Personal data is deleted, except data that Velora is legally required to keep, such as
+invoices.
+5. Privacy and data protection rights
+Customers can exercise the following rights over their personal data:
+Access: obtain a copy of the personal data Velora holds.
+Rectification: correct inaccurate or incomplete data.
+Erasure: request deletion of personal data.
+Portability: receive personal data in a structured, machine-readable format.
+Objection and restriction: object to or limit certain uses of personal data, such as
+marketing.
+Most data can be corrected directly in My Account > Profile. For any other request, the
+customer must send an email to the Velora privacy team (privacy@velora.example) from the
+email address linked to the account. Velora may ask for additional information to verify the
+customer's identity. Requests are answered within one month.
+6. Marketing communications
+Customers can unsubscribe from marketing emails using the link at the bottom of any
+marketing email, or in My Account > Profile > Communication preferences.
+Service emails (order confirmations, shipping updates, refunds) cannot be disabled.

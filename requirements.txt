@@ -1,32 +1,26 @@
+# Datos y análisis 
 datasets
 pandas
 numpy
-matplotlib
-seaborn
-scikit-learn
 scipy
-ipywidgets
-plotly
-numpy
-pandas
 matplotlib
 seaborn
+plotly
+
+# Modelos de clasificación 
 scikit-learn
 joblib
-torch 
-datasets
+torch
 transformers
-pandas
+accelerate
+
+# Búsqueda semántica y RAG
+beautifulsoup4
+pypdf
 sentence-transformers
-scikit-learn
-joblib
-openai
 google-genai
 python-dotenv
-# Aplicación web y evaluación (ya incluidas en nlp_env)
+
+# Web de pruebas y evaluación del RAG
 tornado
-markdown-it-py
 pydantic
-# Solo si se añaden documentos PDF o DOCX a knowledge_base/documents
-# pypdf
-# python-docx

@@ -1,0 +1,53 @@
+Orders, Cart and Cancellations
+Document ID VEL-POL-04
+Version 3.0
+Effective date 1 March 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+1. Shopping cart
+Products in the cart are not reserved. Availability is confirmed only when the order is
+placed.
+For logged-in customers, the cart is saved for 30 days. For guest customers, the cart is
+kept only in the current browser.
+A maximum of 10 units of the same product can be added to an order.
+To remove a product, click the bin icon next to the product in the cart, or set the
+quantity to zero.
+2. Placing an order
+Orders can be placed with a Velora account or as a guest. After placing an order, the
+customer receives a confirmation email with the order number.
+Order statuses:
+Status Meaning
+Received The order has been placed and payment is confirmed.
+Processing The order is being prepared at the warehouse.
+Shipped The order has been handed over to the carrier.
+Delivered The carrier has confirmed delivery.
+Cancelled The order has been cancelled and the payment released or refunded.
+3. Changing an order
+Changes to an order (delivery address, adding or removing products, changing size or colour)
+are only possible while the order status is Received. This is usually the first 30 minutes
+after the order is placed.
+Changes can be made in My Account > Orders > Edit order. Once the order is in
+Processing, it cannot be changed. The customer can cancel it (if still possible) and place a
+new order.
+The payment method cannot be changed after the order has been placed.
+4. Cancelling an order
+Orders can be cancelled while the status is Received or Processing, in My Account
+> Orders > Cancel order. Guest customers can use the Find my order page.
+Partial cancellations (cancelling only some products) are possible while the order is in
+Received status only.
+Once an order is Shipped, it cannot be cancelled. The customer can refuse the
+delivery or return the products following the Returns and Refunds Policy.
+Refunds for cancelled orders:
+Card payments: the authorisation is released (see the Payments and Invoices
+document).
+PayPal, Bizum and bank transfer: the amount is refunded within 5 business days.
+Velora may cancel an order if a product becomes unavailable after the order is placed or if
+payment cannot be verified. In that case the customer is informed by email and receives a
+full refund.
+5. Order history
+Logged-in customers can see all orders from the last 3 years in My Account >
+Orders.
+Guest orders are not linked to an account. They can be consulted with the order
+number and email address on the Find my order page.
+Guest orders cannot be transferred to an account created later.

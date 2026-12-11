@@ -1,6 +1,6 @@
 /* =========================================================================
    SupportAI — página de pruebas del sistema (JavaScript sin dependencias)
-   Flujo: frase del cliente -> clasificación (mejor modelo del notebook 2)
+   Flujo: frase del cliente -> clasificación (DistilBERT, notebook 2)
           -> top 3 tickets más parecidos -> respuesta del LLM mediante RAG.
    Todos los resultados vienen de /api/analyze, que ejecuta el pipeline real.
    Diseño para ordenador: entrada fija a la izquierda, resultados a la derecha.
@@ -79,7 +79,7 @@ function render() {
         <div class="card model-card">
           <div class="section-label">Clasificador</div>
           <div class="m-name">${m ? esc(m.label) : "Cargando…"}</div>
-          <div class="m-reason" title="${esc(m?.reason || "")}">El modelo con mayor puntuación en los notebooks (Macro-F1 en el conjunto de test)</div>
+          <div class="m-reason">Modelo elegido para el sistema: un Transformer que entiende el contexto de la frase completa</div>
           ${tm ? `<div class="stats">
             <div class="stat"><b>${(tm.macro_f1 * 100).toFixed(2)}%</b><span>Macro-F1 test</span></div>
             <div class="stat"><b>${(tm.accuracy * 100).toFixed(2)}%</b><span>Accuracy test</span></div>

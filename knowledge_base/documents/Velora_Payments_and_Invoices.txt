@@ -1,0 +1,60 @@
+Payments and Invoices
+Document ID VEL-POL-03
+Version 3.0
+Effective date 1 March 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+1. Accepted payment methods
+The payment methods below apply to orders delivered in Spain. Other countries have
+different payment methods (see the Country Terms of each country).
+Online store and app:
+Credit and debit cards: Visa, Mastercard and American Express.
+PayPal.
+Bizum (only for customers with a Spanish bank account).
+Bank transfer.
+Physical stores:
+Cash, credit and debit cards, and Bizum.
+Velora does not accept cash on delivery.
+2. When the customer is charged
+Cards: the amount is authorised (reserved) when the order is placed and charged
+when the order is shipped. If an order is shipped in several packages, the charge may
+appear as several separate payments.
+PayPal and Bizum: the amount is charged when the order is placed.
+Bank transfer: the order is held for 3 business days while waiting for the transfer. If
+the payment is not received within that period, the order is cancelled automatically.
+The bank details and reference are shown on the order confirmation page.
+All prices include VAT.
+3. Payment problems
+Card declined:
+Check that the card number, expiry date and security code are correct.
+Make sure the card is enabled for online payments and that the 3D Secure verification
+has been completed in the banking app.
+Try a different payment method.
+Velora does not receive information about why a bank declines a payment. For the reason of
+a decline, the customer must contact their bank.
+Duplicate charge: if a charge appears twice, it is usually a temporary authorisation that the
+bank releases automatically within 7 days. If the duplicate charge remains after 7 days, the
+customer should contact Customer Service with the order number.
+Cancelled orders: if an order paid by card is cancelled before shipment, the authorisation is
+released. The time it takes to disappear from the account depends on the bank, up to 7
+days.
+4. Payment security
+Velora staff will never ask for a full card number, security code or banking passwords by
+email, chat or phone. Card data is processed by a certified payment provider and is not
+stored by Velora.
+5. Invoices
+A simplified invoice is included in the order confirmation email for every order.
+A full invoice (with company name and tax identification number) can be requested in
+My Account > Orders > Request invoice, within 90 days of the purchase date.
+Invoices for in-store purchases must be requested at the store, with the purchase
+receipt.
+Invoices cannot be issued for orders that were fully cancelled or refunded.
+If the invoice data is incorrect, the customer can request a corrected invoice within 30
+days of issue through Customer Service.
+6. Promotional codes
+Only one promotional code can be used per order.
+Promotional codes must be entered at checkout and cannot be applied after the order
+has been placed.
+Each code has its own conditions and expiry date, shown in the communication where
+it was sent.

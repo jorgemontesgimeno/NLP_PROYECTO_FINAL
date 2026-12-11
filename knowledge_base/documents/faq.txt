@@ -1,0 +1,127 @@
+Frequently Asked Questions
+
+Last updated: 12 October 2026 · 5 min read
+
+These answers summarise the main Velora policies for orders delivered in Spain. For full details and for other countries, see the corresponding policy documents.
+
+Orders
+
+How do I know if my order has been placed correctly?
+You will receive a confirmation email with your order number a few minutes after placing the order. If you do not receive it, check your spam folder or look for the order in My Account > Orders.
+
+Can I change my order after placing it?
+Only during the first minutes, while the order status is "Received". After that, the order cannot be changed, but you can cancel it while it is in "Processing" and place a new one.
+
+How do I cancel my order?
+Go to My Account > Orders and click Cancel order. This is possible until the order is shipped. Once it has been shipped, you will need to return it.
+
+I placed an order as a guest. How can I see it?
+Use the Find my order page with your order number and email address.
+
+Is there a limit on how many units I can buy?
+Yes, a maximum of 10 units of the same product per order.
+
+Shipping and delivery
+
+How much does shipping cost?
+In Spain, standard shipping costs €4.95 and is free for orders over €50. Express shipping costs €9.95. Click & Collect is always free. Bulky items and Marketplace products have different costs.
+
+How long will my order take to arrive?
+Standard delivery in Spain takes 3–5 business days and express delivery 1–2 business days, counted from the day the order is shipped.
+
+Do you ship to the Canary Islands?
+No. Velora does not deliver to the Canary Islands, Ceuta or Melilla.
+
+Which countries do you deliver to?
+Spain (mainland and Balearic Islands), mainland Portugal, mainland France, Germany and mainland Italy.
+
+How can I track my order?
+You will receive an email with a tracking link when your order is shipped. You can also find the tracking number in My Account > Orders.
+
+My order hasn't arrived. What should I do?
+If more than 3 business days have passed since the estimated delivery date, contact Customer Service and we will open an investigation with the carrier.
+
+My package arrived damaged. What can I do?
+Report it within 48 hours through My Account > Orders > Report a problem, with photos. We will send a replacement or give you a full refund.
+
+I received the wrong product.
+Report it within 14 days. We will send you a free return label and the correct product.
+
+Returns and refunds
+
+How long do I have to return a product?
+Most products can be returned within 30 days of delivery. Electronics have a 14-day return period.
+
+Are returns free?
+Returns in store are free. For returns by post from Spain, €3.95 is deducted from the refund, unless the product is defective or incorrect.
+
+Can I return a sale item?
+Yes, unless it is marked as "Final sale".
+
+Can I return a product bought online in a store?
+Yes, in any Velora store, showing your order number.
+
+Can I return a product bought in a store by post?
+No. Products bought in a store can only be returned in a store.
+
+When will I receive my refund?
+We process the refund within 5 business days after receiving your return. Then it takes 3–5 business days for cards, 1–2 for PayPal, 1–3 for Bizum and 5–7 for bank transfers.
+
+Can I get my refund on a different card?
+No. Refunds are always made to the original payment method.
+
+Can I exchange a product for a different one?
+Online, you can only exchange for a different size or colour of the same product. For a different product, return the original and place a new order, or exchange it in a store.
+
+Payments
+
+Which payment methods do you accept?
+In Spain: Visa, Mastercard, American Express, PayPal, Bizum and bank transfer. Cash is accepted only in stores.
+
+Do you accept cash on delivery?
+No.
+
+My card was declined. Why?
+We do not receive the reason from the bank. Check your card details and 3D Secure verification, or try another payment method. For the exact reason, contact your bank.
+
+I have been charged twice.
+It is usually a temporary authorisation that disappears within 7 days. If it is still there after 7 days, contact Customer Service with your order number.
+
+How can I get an invoice?
+A simplified invoice is included in your confirmation email. For a full invoice, go to My Account > Orders > Request invoice within 90 days of purchase.
+
+Account
+
+I forgot my password.
+Click Forgot password on the login page. The reset link is valid for 60 minutes.
+
+How do I change my email address?
+In My Account > Profile. You will need to confirm the change from the new email address.
+
+How do I close my account?
+In My Account > Settings > Close account. You cannot close it while you have orders or returns in progress.
+
+Products
+
+Will an out-of-stock product be available again?
+We do not know restock dates in advance. Click Notify me on the product page to receive an email if it becomes available again.
+
+Can I check if a product is available in a store?
+Yes, using the Check store availability button on the product page.
+
+What is the warranty on your products?
+Products sold by Velora have a 3-year warranty against manufacturing defects. Marketplace products are covered by the seller's warranty.
+
+Do you assemble furniture?
+No. Velora does not offer assembly services.
+
+Contact
+
+How can I contact Customer Service?
+By chat on the website and app (Monday–Friday 9:00–21:00, Saturday 10:00–18:00), by email at support@velora.example, or by requesting a callback from the chat.
+
+How can I speak with a person?
+Type "agent" in the chat during opening hours.
+
+What are your store opening hours?
+Monday to Saturday, 10:00–21:00. Stores are closed on Sundays and public holidays, except Sundays in December (11:00–20:00).

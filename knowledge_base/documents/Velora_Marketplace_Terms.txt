@@ -1,0 +1,62 @@
+Velora Marketplace: Products Sold by Other
+Sellers
+Document ID VEL-POL-11
+Version 3.0
+Effective date 1 September 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+Effective from 1 September 2025.
+1. What is the Velora Marketplace
+In addition to products sold directly by Velora, the online store includes products sold by
+independent sellers ("Marketplace sellers"). These products are identified on the product
+page with the label "Sold and shipped by [seller name]". Products sold by Velora show
+the label "Sold and shipped by Velora".
+The customer pays for all products through Velora, but the contract of sale for Marketplace
+products is with the seller.
+The Velora policies on returns, shipping and warranty do not apply in full to
+Marketplace products. This document describes the conditions that apply instead.
+2. Shipping
+Each Marketplace seller sets its own delivery times and shipping costs, shown on the
+product page and at checkout.
+Marketplace products are shipped separately from Velora products, even when they are
+part of the same order.
+The cost of Marketplace products does not count towards Velora's free shipping
+thresholds.
+Express delivery, Click & Collect and delivery to Packstation or pick-up points are not
+available for Marketplace products.
+Marketplace sellers deliver only to Spain and Portugal.
+Tracking information is provided by the seller and appears in My Account > Orders
+when available.
+3. Cancellations
+A Marketplace product can be cancelled only until the seller confirms shipment. The
+cancellation is requested in My Account > Orders, and the seller has 1 business day to
+accept it.
+4. Returns
+Marketplace sellers must accept returns for at least 14 days from delivery. Many
+sellers offer longer periods; the seller's return period is shown on the product page
+under Seller information.
+Returns are requested in My Account > Orders > Return item, as for Velora
+products. The request is sent to the seller.
+The seller decides whether return shipping is free or paid by the customer. This is
+shown on the product page.
+Marketplace products cannot be returned in Velora stores.
+The refund is issued by Velora within 5 business days after the seller confirms that
+the returned product has been received.
+5. Warranty and defective products
+The seller is responsible for the warranty of Marketplace products. Claims are
+submitted through My Account > Orders > Report a problem, and are forwarded
+to the seller.
+The Velora 3-year warranty described in the Warranty, Products and Technical Support
+document applies only to products sold by Velora.
+6. Velora Marketplace Guarantee
+If a Marketplace seller does not respond to a return request, cancellation or warranty claim
+within 3 business days, or if the customer and the seller cannot agree on a solution, the
+customer can ask Velora to intervene by clicking Request Velora help in the order.
+Velora will review the case within 5 business days. If Velora decides in favour of the
+customer, Velora refunds the purchase price directly, up to €500 per order. Cases above
+€500 are reviewed individually.
+7. Contacting a seller
+Customers can contact a seller through My Account > Orders > Contact seller. Sellers
+must reply within 2 business days. Velora Customer Service cannot provide sellers' phone
+numbers or email addresses.

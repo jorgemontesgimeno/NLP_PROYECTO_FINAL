@@ -1,0 +1,65 @@
+Warranty, Products and Technical Support
+
+Last updated: 12 October 2026 · 2 min read
+
+1. Warranty
+
+All new products sold by Velora have a 3-year warranty. Products sold by Marketplace sellers are covered by the seller's warranty (see the Velora Marketplace document). Additional rules for electronics are described in the Electronics guide.
+
+The Velora warranty covers manufacturing defects, starting on the delivery date (or pick-up date for Click & Collect).
+
+The warranty does not cover:
+
+- Damage caused by misuse, accidents, liquids or falls.
+
+- Normal wear and tear (for example, worn soles, faded colours, reduced battery capacity over time).
+
+- Products repaired or modified by anyone other than Velora or the manufacturer's authorised service.
+
+- Consumable items such as batteries, filters or cables when they are sold separately.
+
+2. How to make a warranty claim
+
+- During the return window (30 days, or 14 days for electronics): the customer can return the defective product as described in the Returns and Refunds Policy, free of charge, and choose a replacement or a refund.
+
+- After the return window: the customer must submit a claim in My Account > Orders > Report a problem, including a description of the defect and photos or a video. Velora assesses the claim within 7 business days.
+
+If the claim is accepted, Velora will repair or replace the product. If neither repair nor replacement is possible, the purchase price is refunded. The customer does not pay any shipping costs for accepted warranty claims.
+
+Some manufacturers offer an additional warranty. In that case, the customer can contact the manufacturer directly using the documentation included with the product.
+
+3. Product information
+
+- All information available about a product (materials, dimensions, size guide, technical specifications, care instructions) is shown on the product page.
+
+- Customer Service cannot provide information that is not shown on the product page, such as manufacturing details or compatibility with third-party devices not listed in the specifications.
+
+4. Product availability
+
+- Online: the product page shows whether a product is In stock, Low stock or Out of stock.
+
+- In store: the Check store availability button on the product page shows stock in each store. Stock in stores is updated every 2 hours and is not reserved.
+
+- For out-of-stock products, the customer can click Notify me to receive an email if the product becomes available again. Velora does not know restock dates in advance and cannot guarantee that a product will be restocked.
+
+- Some products are sold online only or in store only, as indicated on the product page.
+
+5. App and website technical issues
+
+Supported platforms:
+
+- Website: the last two versions of Chrome, Firefox, Safari and Edge.
+
+- App: iOS 16 or later, Android 11 or later.
+
+Basic troubleshooting:
+
+- Update the app to the latest version, or refresh the web page.
+
+- Clear the browser cache and cookies, or reinstall the app.
+
+- Try another browser or device.
+
+- Check the Velora service status page for known incidents.
+
+If the problem continues, the customer should contact Customer Service and include the device, operating system, app or browser version, a description of the problem and a screenshot if possible.

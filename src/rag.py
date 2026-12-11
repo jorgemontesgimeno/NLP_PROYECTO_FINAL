@@ -6,10 +6,11 @@
 from pathlib import Path
 import re
 import os
-import numpy as np
 
+import numpy as np
 from dotenv import load_dotenv
-from sklearn.feature_extraction.text import TfidfVectorizer
+from google import genai
+from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
 # Modelo Gemini gratuito
@@ -34,39 +35,11 @@ print("Modelo Gemini:", GEMINI_MODEL)
 
 
 # ============================================================
-# 2. LECTURA DE DOCUMENTOS
+# 2. CARGA Y DIVISIÓN DE DOCUMENTOS EN CHUNKS
 # ============================================================
 
-def read_document(path):
-
-    if path.suffix.lower() == ".txt":
-        return path.read_text(
-            encoding="utf-8",
-            errors="ignore"
-        )
-
-    if path.suffix.lower() == ".pdf":
-        from pypdf import PdfReader
-
-        return "\n".join(
-            page.extract_text() or ""
-            for page in PdfReader(str(path)).pages
-        )
-
-    if path.suffix.lower() == ".docx":
-        from docx import Document
-
-        return "\n".join(
-            paragraph.text
-            for paragraph in Document(str(path)).paragraphs
-        )
-
-    return ""
-
-
-# ============================================================
-# 3. CARGA Y DIVISIÓN DE DOCUMENTOS EN CHUNKS
-# ============================================================
+# Lee los documentos .txt de la base de conocimiento y los divide en
+# fragmentos de chunk_size caracteres que se solapan overlap caracteres.
 
 def load_and_chunk_documents(
     folder,
@@ -80,48 +53,37 @@ def load_and_chunk_documents(
         )
 
     chunks = []
+    step = chunk_size - overlap
 
-    for path in Path(folder).glob("**/*"):
+    for path in sorted(Path(folder).glob("**/*.txt")):
 
-        if path.is_file() and path.suffix.lower() in (
-            ".txt", ".pdf", ".docx"
-        ):
+        text = re.sub(
+            r"\s+",
+            " ",
+            path.read_text(encoding="utf-8", errors="ignore")
+        ).strip()
 
-            text = re.sub(
-                r"\s+",
-                " ",
-                read_document(path)
-            ).strip()
+        for start in range(0, len(text), step):
 
-            step = chunk_size - overlap
+            part = text[start:start + chunk_size].strip()
 
-            for start in range(0, len(text), step):
-
-                part = text[start:start + chunk_size].strip()
-
-                if part:
-                    chunks.append({
-                        "text": part,
-                        "source": path.name
-                    })
+            if part:
+                chunks.append({
+                    "text": part,
+                    "source": path.name
+                })
 
     if not chunks:
         raise ValueError(
-            f"No hay documentos legibles en {folder}"
+            f"No hay documentos .txt en {folder}"
         )
 
     return chunks
 
 
-
 # ============================================================
-# 4. RECUPERACIÓN DE INFORMACIÓN (DOCUMENT RETRIEVER)
+# 3. RECUPERACIÓN DE INFORMACIÓN (DOCUMENT RETRIEVER)
 # ============================================================
-
-from sentence_transformers import SentenceTransformer
-from sklearn.metrics.pairwise import cosine_similarity
-import numpy as np
-
 
 class DocumentRetriever:
 
@@ -140,13 +102,8 @@ class DocumentRetriever:
 
         self.chunks = chunks
 
-        texts = [
-            chunk["text"]
-            for chunk in chunks
-        ]
-
         self.matrix = self.model.encode(
-            texts,
+            [chunk["text"] for chunk in chunks],
             convert_to_numpy=True,
             normalize_embeddings=True,
             show_progress_bar=True
@@ -178,15 +135,13 @@ class DocumentRetriever:
             self.matrix
         ).ravel()
 
-        # Ordenar de mayor a menor similitud
-        indices = np.argsort(scores)[::-1]
-
+        # Ordenar de mayor a menor similitud y quedarse con los que superan el umbral
         results = []
 
-        for i in indices:
+        for i in np.argsort(scores)[::-1]:
 
             if scores[i] < min_score:
-                continue
+                break
 
             results.append({
                 **self.chunks[i],
@@ -199,13 +154,9 @@ class DocumentRetriever:
         return results
 
 
-
 # ============================================================
-# 5. GENERACIÓN DE RESPUESTAS CON GEMINI
+# 4. GENERACIÓN DE RESPUESTAS CON GEMINI
 # ============================================================
-
-
-from google import genai
 
 def generate_answer(question, chunks):
 
@@ -224,7 +175,7 @@ def generate_answer(question, chunks):
         for chunk in chunks
     )
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    sources = sorted(set(chunk["source"] for chunk in chunks))
 
     prompt = f"""
     Eres un asistente de atención al cliente.
@@ -245,9 +196,11 @@ def generate_answer(question, chunks):
     {question}
     """
 
+    client = genai.Client(api_key=GEMINI_API_KEY)
+
     try:
         response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
+            model=GEMINI_MODEL,
             contents=prompt,
             config={"temperature": 0}
         )
@@ -266,9 +219,7 @@ def generate_answer(question, chunks):
 
         return {
             "answer": answer,
-            "sources": sorted(set(
-                chunk["source"] for chunk in chunks
-            )),
+            "sources": sources,
             "escalate": escalate
         }
 
@@ -277,8 +228,6 @@ def generate_answer(question, chunks):
 
         return {
             "answer": f"Error al generar respuesta: {type(e).__name__}: {e}",
-            "sources": sorted(set(
-                chunk["source"] for chunk in chunks
-            )),
+            "sources": sources,
             "escalate": True
         }

@@ -1,0 +1,76 @@
+Shipping and Delivery Policy
+Document ID VEL-POL-02
+Version 3.0
+Effective date 1 March 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+1. Delivery area
+Velora delivers to the following destinations:
+Mainland Spain and the Balearic Islands (deliveries to the Balearic Islands take one
+additional business day).
+Portugal (mainland).
+France (mainland), Germany and Italy (mainland).
+Velora does not deliver to the Canary Islands, Ceuta, Melilla or any country not listed above.
+Orders cannot be placed with a delivery address outside the delivery area.
+2. Shipping options and costs (Spain)
+The following options and costs apply to orders delivered in Spain. For Portugal, France,
+Germany and Italy, see the Country Terms of each country. Bulky items have their own
+delivery conditions (see the Home and Furniture Guide).
+Option Delivery time Cost Availability
+Standard 3–5 business days €4.95, free for orders
+over €50
+Mainland Spain and Balearic
+Islands
+Express 1–2 business days €9.95 Mainland Spain only
+Click &
+Collect
+Ready in 2–4 business
+days
+Free Velora stores in Spain
+The €50 free shipping threshold is calculated after discounts are applied and does not
+include the shipping cost itself.
+Click & Collect orders are held in store for 10 days. Orders not picked up within 10
+days are cancelled and refunded automatically.
+3. Order processing times
+Orders placed on a business day before 14:00 (CET) are shipped the same day.
+Orders placed after 14:00, on weekends or on public holidays are shipped the next
+business day.
+Delivery times are counted from the day the order is shipped, not from the day it is
+placed.
+4. Tracking an order
+When an order is shipped, the customer receives an email with a tracking number and
+a link to the carrier's website.
+The tracking information is also available in My Account > Orders.
+Tracking information may take up to 24 hours after shipment to appear on the
+carrier's website.
+Some orders are shipped in more than one package. In that case, each package has its
+own tracking number.
+5. Delayed deliveries
+If an order has not arrived 3 business days after the estimated delivery date, the
+customer should contact Customer Service. Velora will open an investigation with the carrier,
+which can take up to 5 business days.
+If the package is confirmed as lost, the customer can choose between:
+Reshipment of the same products at no cost (subject to availability), or
+A full refund, including shipping costs.
+6. Damaged deliveries
+If the package or the product arrives damaged, the customer must report it within 48 hours
+of delivery through My Account > Orders > Report a problem, including photos of the
+package and the product.
+Velora will offer a replacement or a full refund. The customer does not pay any return
+shipping costs.
+7. Missing or wrong items
+Missing item: if an item from the order is missing, the customer should first check
+whether the order was shipped in several packages (see section 4). If the item is still
+missing, it must be reported within 14 days of delivery.
+Wrong item: if the customer receives a product that is different from the one ordered,
+it must be reported within 14 days of delivery. Velora provides a free return label and
+sends the correct product once availability is confirmed. If the correct product is no
+longer available, a full refund is issued.
+8. Changing the delivery address
+The delivery address can only be changed while the order status is Received. See the
+Orders, Cart and Cancellations document. Once an order has been shipped, the address
+cannot be changed by Velora.
+9. Failed delivery attempts
+The carrier makes two delivery attempts. If both attempts fail, the package is returned to the
+warehouse and the order is refunded, excluding the original shipping cost.

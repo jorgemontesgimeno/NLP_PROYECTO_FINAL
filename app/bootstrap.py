@@ -1,4 +1,4 @@
-"""Preparación del entorno compartida por la aplicación web y la evaluación.
+"""Preparación del entorno de la aplicación web.
 
 Los módulos de ``src/`` se importan como ``src.<modulo>`` y ``src/rag.py`` busca el
 archivo ``.env`` en ``Path.cwd()`` en el momento de importarse. Para que todo funcione

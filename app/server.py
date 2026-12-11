@@ -12,7 +12,7 @@ modo que no hace falta instalar ningún framework nuevo.
 =====================  ==========================================================
 GET  /                 Página de pruebas (app/static/index.html)
 GET  /api/status       Estado de carga y modelo utilizado con sus métricas de test
-POST /api/analyze      Ejecuta CustomerSupportPipeline (mejor modelo + top 3 + RAG)
+POST /api/analyze      Ejecuta CustomerSupportPipeline (DistilBERT + top 3 + RAG)
 =====================  ==========================================================
 """
 from __future__ import annotations

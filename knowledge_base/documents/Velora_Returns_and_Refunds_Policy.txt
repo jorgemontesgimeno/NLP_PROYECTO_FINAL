@@ -1,0 +1,79 @@
+Returns and Refunds Policy
+Document ID VEL-POL-01
+Version 3.0
+Effective date 1 March 2025
+Status In force
+Owner Legal & Customer Policy
+Classification Public
+Effective from 1 March 2025. This policy applies to products sold by Velora and delivered in
+Spain. For orders delivered in other countries, the Country Terms of that country also apply.
+Products sold by Marketplace sellers follow the Velora Marketplace document. Additional
+conditions for specific product types are described in the Electronics, Clothing and Footwear,
+and Home and Furniture guides.
+1. Return window
+Most products can be returned within 30 calendar days from the delivery date.
+Electronics (headphones, speakers, smartwatches, small appliances and accessories)
+can be returned within 14 calendar days from the delivery date.
+For Click & Collect orders, the return window starts on the day the order is picked up in
+store.
+2. Products that cannot be returned
+The following products cannot be returned unless they are defective or the customer
+received the wrong item:
+Products marked as "Final sale" on the product page.
+Personalised or engraved products.
+Underwear, swimwear and earrings if the hygiene seal has been removed.
+Software or digital content once it has been downloaded or activated.
+3. Condition of returned products
+Returned products must be unused, in their original packaging and with all labels and
+accessories included. If a product shows signs of use, Velora may reduce the refund amount
+or reject the return. The customer will be informed by email of the reason.
+4. How to return a product online
+1. Go to My Account > Orders, select the order and click Return item.
+2. Select the product(s) and the reason for the return.
+3. Download the prepaid return label and attach it to the package.
+4. Drop off the package at any partner drop-off point within 7 days of generating the
+label. After 7 days the label expires and a new return must be requested.
+Return shipping costs:
+Free if the product is defective, damaged on arrival or not the item ordered.
+In all other cases, €3.95 is deducted from the refund.
+Customers who purchased as guests can start a return using the Find my order page with
+their order number and email address.
+5. Returns in store
+Products bought online can be returned free of charge in any Velora store. The
+customer must show the order number or the confirmation email.
+Products bought in a store can only be returned in a store. They cannot be returned
+by post. The purchase receipt is required.
+Refunds for in-store returns follow the same timelines described in section 7.
+6. Exchanges
+Same product, different size or colour: can be requested online through Return
+item > Exchange, free of charge, once per item. The new item is shipped when the
+returned item is received at the warehouse, subject to availability.
+Different product: exchanges for a different product are not possible online. The
+customer must return the original product and place a new order.
+In store: products can be exchanged for any other product in store if it is in stock. If
+the new product is more expensive, the customer pays the difference. If it is cheaper,
+the difference is refunded to the original payment method.
+7. Refunds
+Once the returned product arrives at the warehouse, it is inspected and the refund is
+processed within 5 business days. The customer receives an email when the refund is
+issued.
+After the refund is issued, the time until the money is available depends on the original
+payment method:
+Payment method Time until funds are available
+Credit or debit card 3–5 business days
+PayPal 1–2 business days
+Bizum 1–3 business days
+Bank transfer 5–7 business days
+Refunds are always made to the original payment method. Refunds cannot be transferred to
+a different card or account.
+Original shipping costs are refunded only if the entire order is returned or if the product
+was defective or incorrect.
+8. Checking the status of a refund
+The status of a return and refund can be checked in My Account > Orders > Returns. The
+possible statuses are: Return requested, In transit, Received, Refund issued and Rejected.
+If more than 14 days have passed since the status changed to Received and the refund has
+not been issued, the customer should contact Customer Service (see the Stores, Contact and
+Feedback document).
+9. Defective products
+If a product is defective, the customer can return it under this policy within the return
+window, or make a warranty claim. See the Warranty and Technical Support document.
